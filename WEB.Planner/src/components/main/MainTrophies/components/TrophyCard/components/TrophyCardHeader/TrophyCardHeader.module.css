@@ -1,0 +1,37 @@
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.title {
+  font-weight: 600;
+}
+
+.titleInput {
+  width: 70%;
+  padding-bottom: 2px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-base);
+  font-weight: 600;
+  border: none;
+  border-bottom: 1px solid var(--clr-lavender-500);
+}
+.titleInput:focus {
+  outline: none;
+}
+
+.icons {
+  display: flex;
+  gap: 0.5rem;
+}
+.icons svg {
+  padding: 8px;
+  width: 15px;
+  height: 15px;
+  background: var(--clr-lavender-200);
+  color: var(--clr-gray-700);
+  font-size: var(--fs-sm);
+  border-radius: 50%;
+}
+

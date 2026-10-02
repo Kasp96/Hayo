@@ -1,0 +1,16 @@
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.chip {
+  padding: 5px 13px;
+  border-radius: 20px;
+  background: var(--clr-lavender-200);
+  border: 1px solid var(--clr-lavender-300);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  color: var(--clr-purple-700);
+  font-weight: 500;
+}

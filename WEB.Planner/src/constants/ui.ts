@@ -1,0 +1,15 @@
+export const SIZE_CLASS = {
+  size18: "size18",
+  size19: "size19",
+  sizeLg: "sizeLg",
+  size22: "size22",
+  sizeXl: "sizeXl",
+  size26: "size26",
+  size2xl: "size2xl",
+  size36: "size36",
+  size3xl: "size3xl",
+  size4xl: "size4xl",
+  size5xl: "size5xl",
+  size6xl: "size6xl",
+  size7xl: "size7xl",
+} as const;

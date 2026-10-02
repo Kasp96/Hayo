@@ -1,0 +1,30 @@
+.dateWrapper {
+  position: relative;
+  width: fit-content;
+}
+
+.date {
+  font-size: var(--fs-sm);
+  color: var(--clr-lavender-500);
+  font-weight: 500;
+}
+.dateInput,
+.dateInput:focus {
+  font-family: var(--ff-ui-primary);
+  border: none;
+  outline: none;
+}
+.dateInput::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+}
+
+.calendarIcon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: var(--clr-lavender-500);
+}
+

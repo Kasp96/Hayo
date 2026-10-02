@@ -1,0 +1,25 @@
+.field {
+  position: relative;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--clr-gray-500);
+  border-radius: 12px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-base);
+  outline: none;
+}
+.inputError {
+  border: 1px solid var(--clr-red-500) !important;
+}
+.errorText {
+  position: absolute;
+  bottom: -1rem;
+  left: 0;
+  color: var(--clr-red-500);
+  font-size: var(--fs-11);
+  margin-top: 4px;
+}
+

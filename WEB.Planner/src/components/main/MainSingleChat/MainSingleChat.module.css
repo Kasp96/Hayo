@@ -1,0 +1,24 @@
+.chatContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-bottom: env(safe-area-inset-bottom);
+  overflow: hidden;
+  z-index: 1;
+}
+
+.newMsgButton {
+  position: absolute;
+  bottom: 4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  background: var(--clr-lavender-100);
+  border: 1px solid var(--clr-gray-200);
+  padding: 4px 6px;
+  border-radius: 10px;
+  font-family: var(--ff-ui-primary);
+}
+
+

@@ -1,0 +1,34 @@
+.genderRow {
+  display: flex;
+  gap: 6px;
+}
+
+.genderBtn {
+  flex: 1;
+  padding: 7px 4px;
+  border: 1.5px solid var(--clr-lavender-300);
+  border-radius: 10px;
+  background: var(--clr-white);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--clr-lavender-600);
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    background 0.15s,
+    color 0.15s;
+}
+
+.genderBtn:hover {
+  border-color: var(--clr-purple-300);
+  color: var(--clr-purple-700);
+}
+
+.genderBtnActive {
+  border-color: var(--clr-purple-500);
+  background: var(--clr-lavender-200);
+  color: var(--clr-purple-700);
+  font-weight: 700;
+}
+

@@ -1,0 +1,71 @@
+.profileSetup {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-block: 2rem;
+}
+.returnIcon {
+  position: absolute;
+  top: 2.5rem;
+  left: 1.5rem;
+  width: 2rem;
+  height: 2rem;
+  color: var(--clr-lavender-400);
+  z-index: 1;
+}
+
+.flex {
+  display: flex;
+  gap: 1rem;
+}
+.flex div {
+  width: 50%;
+}
+
+.profileSetup input {
+  padding: 14px 16px;
+  width: 100%;
+  font-size: var(--fs-18);
+  color: var(--clr-gray-300);
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 12px;
+  outline: none;
+}
+
+.profileSetup input[name="age"] {
+  pointer-events: none;
+}
+input[type="date"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: var(--clr-white);
+  color: var(--clr-gray-300);
+}
+
+.profileSetup input:focus {
+  outline: none;
+}
+
+.errorWrapper {
+  position: relative;
+}
+
+.nameError {
+  position: absolute;
+  bottom: -1rem;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  color: var(--clr-red-500);
+}
+.padding {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 24px;
+  justify-content: center;
+  height: 100%;
+}
+.tagsStepFlow {
+  justify-content: flex-start;
+  overflow-y: auto;
+}

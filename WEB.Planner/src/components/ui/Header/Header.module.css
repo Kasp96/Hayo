@@ -1,0 +1,24 @@
+.header {
+  position: absolute;
+  top: 1.5rem;
+  left: 50%;
+  transform: translate(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header img {
+  margin-right: -0.5rem;
+}
+.header h2 {
+  font-size: var(--fs-2xl);
+  font-weight: 500;
+  font-family: var(--ff-heading);
+}
+
+.tagsStepFlow {
+  position: static;
+  top: 0;
+  left: 0;
+  transform: translate(0);
+}

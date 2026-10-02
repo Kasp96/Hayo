@@ -1,0 +1,25 @@
+.row {
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-15);
+  font-family: var(--ff-ui-primary);
+  color: var(--clr-gray-700);
+  background: transparent;
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 20px;
+}
+.row div {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+.footerBtn {
+  justify-content: center;
+  width: 100%;
+}
+.deleteAcc {
+  color: var(--clr-red-500);
+}
+

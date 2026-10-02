@@ -1,0 +1,29 @@
+.segmented {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  background: var(--clr-gray-100);
+  border-radius: 12px;
+}
+
+.segment {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  color: var(--clr-gray-500);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.segmentActive {
+  background: var(--clr-white);
+  color: var(--clr-purple-500);
+  box-shadow: 0 1px 4px rgba(30, 30, 30, 0.12);
+}

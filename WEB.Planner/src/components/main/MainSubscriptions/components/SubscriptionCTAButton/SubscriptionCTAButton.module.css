@@ -1,0 +1,7 @@
+.btnWrapper {
+  padding: 1rem;
+  width: 100%;
+}
+.continueBtn {
+  font-size: var(--fs-base);
+}

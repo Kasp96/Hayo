@@ -1,0 +1,147 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 1.5rem 0;
+  width: 100%;
+}
+
+.iconCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--clr-lavender-200);
+  color: var(--clr-purple-500);
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-500);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+}
+
+.slot {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--clr-gray-250);
+  border-radius: 20px;
+  background: var(--clr-gray-100);
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    border-color 0.2s,
+    background 0.2s,
+    box-shadow 0.2s;
+}
+
+.slot:hover {
+  border-color: var(--clr-purple-300);
+  background: var(--clr-lavender-100);
+  box-shadow: 0 2px 16px rgba(123, 62, 255, 0.08);
+}
+
+.slot:active {
+  transform: scale(0.98);
+}
+
+.mainSlot {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.mainLabel {
+  position: absolute;
+  bottom: -1.75rem;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  color: var(--clr-gray-400);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-weight: 500;
+  pointer-events: none;
+}
+
+.extraHeading {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--clr-gray-600);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+.extraSlot {
+  aspect-ratio: 1;
+  border-radius: 16px;
+}
+
+.preview {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: var(--clr-gray-400);
+  pointer-events: none;
+}
+
+.placeholder span {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+}
+
+.editBadge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--clr-white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  color: var(--clr-purple-500);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hiddenInput {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 3;
+}
+

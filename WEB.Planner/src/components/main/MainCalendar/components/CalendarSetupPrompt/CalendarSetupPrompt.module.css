@@ -1,0 +1,98 @@
+.prompt {
+  position: fixed;
+  left: 50%;
+  bottom: calc(4rem + env(safe-area-inset-bottom, 0px) + 0.75rem);
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  width: clamp(270px, 90vw, 340px);
+  padding: 1.5rem 1.25rem 1.25rem;
+  background: var(--clr-lavender-100);
+  border: 1px solid var(--clr-lavender-300);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(30, 30, 30, 0.14);
+  font-family: var(--ff-ui-primary);
+  z-index: 150;
+  animation: slideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  color: var(--clr-gray-400);
+  font-size: var(--fs-xs);
+  border-radius: 50%;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.closeButton:active {
+  background: var(--clr-lavender-200);
+  color: var(--clr-gray-700);
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  background: var(--clr-white);
+  color: var(--clr-purple-500);
+  font-size: var(--fs-lg);
+  border-radius: 50%;
+}
+
+.title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--clr-gray-800);
+  text-align: center;
+  margin: 0;
+}
+
+.description {
+  font-size: var(--fs-13);
+  color: var(--clr-gray-500);
+  text-align: center;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.ctaButton {
+  margin-top: 0.4rem;
+  padding: 0.7rem 1.5rem;
+  background: var(--clr-purple-300);
+  color: var(--clr-white);
+  font-family: var(--ff-heading);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  border-radius: 999px;
+  transition: transform 0.1s ease;
+}
+
+.ctaButton:active {
+  transform: scale(0.96);
+}

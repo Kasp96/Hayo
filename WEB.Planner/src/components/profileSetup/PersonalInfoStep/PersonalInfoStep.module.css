@@ -1,0 +1,247 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding-bottom: 1.5rem;
+}
+
+.subtitle {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-400);
+  text-align: center;
+  margin-top: 0.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--clr-white);
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.fieldCard:focus-within {
+  border-color: var(--clr-purple-300);
+  box-shadow: 0 0 0 3px rgba(162, 120, 255, 0.12);
+}
+
+.fieldInner {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.1rem;
+}
+
+.fieldLabel {
+  font-family: var(--ff-ui-primary);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--clr-gray-400);
+}
+
+.fieldInput {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-base);
+  color: var(--clr-gray-900);
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 0;
+}
+
+.fieldInput::placeholder {
+  color: var(--clr-gray-250);
+}
+
+input[type="date"].fieldInput {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.datePicker {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.dateColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.dateColumnMonth {
+  flex: 2;
+}
+
+.dateColumnLabel {
+  font-family: var(--ff-ui-primary);
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--clr-gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dateSelect {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--clr-gray-900);
+  background: transparent;
+  border: none;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  padding: 0;
+  width: 100%;
+  min-width: 0;
+}
+
+.dateSelect option[value=""] {
+  color: var(--clr-gray-400);
+}
+
+.dateSelect option {
+  color: var(--clr-gray-900);
+}
+
+.dateSeparator {
+  width: 1px;
+  background: var(--clr-gray-200);
+  flex-shrink: 0;
+  margin: 0 0.5rem;
+  align-self: stretch;
+}
+
+@media (max-width: 320px) {
+  .fieldCard {
+    padding: 0.6rem 0.6rem;
+    gap: 0.5rem;
+  }
+
+  .datePicker {
+    margin-top: 0.35rem;
+  }
+
+  .dateSeparator {
+    margin: 0 0.3rem;
+  }
+
+  .dateColumnLabel {
+    font-size: 9px;
+  }
+
+  .ageBadge {
+    font-size: 10px;
+    padding: 0.1rem 0.35rem;
+  }
+}
+
+.fieldError {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  color: var(--clr-red-600);
+  padding: 0.35rem 1rem 0;
+}
+
+.fieldLabelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.ageBadge {
+  background: var(--clr-lavender-200);
+  color: var(--clr-purple-700);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 0.1rem 0.45rem;
+  white-space: nowrap;
+}
+
+.genderSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.genderLabel {
+  font-family: var(--ff-ui-primary);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--clr-gray-400);
+  padding-left: 0.25rem;
+}
+
+.genderCards {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.genderCard {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 0.5rem;
+  background: var(--clr-white);
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    background 0.15s,
+    box-shadow 0.15s;
+}
+
+.genderCard:hover {
+  border-color: var(--clr-lavender-400);
+  background: var(--clr-lavender-100);
+}
+
+.genderCardActive {
+  border-color: var(--clr-purple-300);
+  background: var(--clr-lavender-200);
+  box-shadow: 0 0 0 2px rgba(162, 120, 255, 0.15);
+}
+
+.genderCardLabel {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--clr-gray-600);
+}
+
+.genderCardActive .genderCardLabel {
+  color: var(--clr-purple-500);
+  font-weight: 600;
+}

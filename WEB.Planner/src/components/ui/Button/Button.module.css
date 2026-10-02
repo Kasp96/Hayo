@@ -1,0 +1,25 @@
+.button {
+  display: block;
+  padding: 12px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-22);
+  text-align: center;
+  background: var(--clr-gradient-button);
+  color: var(--clr-white);
+  border: none;
+  border-radius: 12px;
+}
+.margin {
+  margin-top: 1.5rem;
+}
+.fullWidth {
+  width: 100%;
+}
+.purple {
+  background: var(--clr-purple-500);
+}
+
+.disabled {
+  filter: grayscale(100%);
+  opacity: 0.5;
+}

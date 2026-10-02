@@ -1,0 +1,91 @@
+.authSection {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding-inline: 24px;
+}
+.returnIcon{
+  position: absolute;
+  top: 2.5rem;
+  left: 2.25rem;
+  width: 2rem;
+  height: 2rem;
+  color: var(--clr-lavender-400);
+  z-index: 1;
+}
+.authSection p {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-17);
+  margin-block: 1rem 1.5rem;
+  line-height: 25px;
+}
+.theme {
+  border-radius: 50%;
+  margin-block: -1.5rem;
+}
+
+.passSection {
+  font-family: var(--ff-ui-primary);
+  text-align: center;
+  padding-inline: 24px;
+}
+
+.passSection form {
+  margin-top: 1.5rem;
+  position: relative;
+}
+
+.passSection form .wrapper,
+.passSection form .wrapper {
+  position: relative;
+}
+.passSection .description {
+  padding-top: 1.5rem;
+  font-size: var(--fs-18);
+}
+
+.passSection form input {
+  padding: 14px 16px;
+  width: 100%;
+  font-size: var(--fs-18);
+  font-family: var(--ff-ui-primary);
+  color: var(--clr-gray-900);
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 12px;
+  margin-bottom: 1.25rem;
+}
+.passSection form input:focus {
+  outline: none;
+}
+
+.passSection form input.error {
+  border: 1px solid var(--clr-red-500);
+}
+
+.passSection form input::placeholder {
+  color: var(--clr-gray-300);
+}
+
+.passSection form .wrapper input:focus {
+  outline: none;
+}
+.errorText {
+  position: absolute;
+  top: 3.25rem;
+  left: 0rem;
+  font-family: var(--ff-ui-primary);
+  font-size: 10px;
+  color: var(--clr-red-500);
+}
+.signUpPrompt {
+  margin-top: 1.5rem;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-17);
+  text-align: center;
+}
+
+.signUpPrompt a {
+  color: var(--clr-orange-500);
+  font-weight: 500;
+}
+

@@ -1,0 +1,83 @@
+.cards {
+  margin-block: 1.1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding-inline: 1rem;
+}
+
+.card {
+  position: relative;
+  flex: 1;
+  padding: 14px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: var(--ff-ui-primary);
+  background: var(--clr-white);
+  border: 1.5px solid var(--clr-gray-200);
+  border-radius: 14px;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.card:active {
+  transform: scale(0.97);
+}
+
+.isActive {
+  border-color: var(--clr-purple-500);
+  background: var(--clr-lavender-100);
+}
+
+.hint {
+  position: absolute;
+  padding: 3px 8px;
+  left: 50%;
+  top: -0.6rem;
+  transform: translateX(-50%);
+  width: max-content;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--clr-white);
+  background: var(--clr-gradient-button);
+  border-radius: 999px;
+}
+
+.card h5,
+.card h6 {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--clr-purple-700);
+}
+
+.subscriptionType {
+  font-size: var(--fs-11);
+  font-weight: 600;
+  color: var(--clr-gray-600);
+}
+
+.oldPrice {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--clr-gray-400);
+  text-decoration: line-through;
+}
+
+.newPrice {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--clr-gray-800);
+}
+
+.priceSummary {
+  font-size: var(--fs-11);
+  font-weight: 500;
+  color: var(--clr-gray-500);
+}

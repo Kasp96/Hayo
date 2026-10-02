@@ -1,0 +1,118 @@
+.calendarWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--clr-white);
+  border-bottom: 1px solid var(--clr-gray-200);
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.addActivityButton {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(4rem + env(safe-area-inset-bottom, 0px) + 1rem);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  background: var(--clr-purple-300);
+  color: var(--clr-white);
+  font-size: var(--fs-lg);
+  border-radius: 50%;
+  box-shadow: 0 6px 16px rgba(30, 30, 30, 0.18);
+  z-index: 140;
+  transition: transform 0.1s ease;
+}
+
+.addActivityButton:active {
+  transform: scale(0.92);
+}
+
+.calendar {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  /* padding-top: 1rem; */
+  padding-bottom: calc(4rem + env(safe-area-inset-bottom, 0px));
+  font-family: var(--ff-ui-primary);
+
+  /* primary — main accent (selection, active states) */
+  --fc-monarch-primary: var(--clr-purple-500);
+  --fc-monarch-primary-foreground: var(--clr-white);
+  --fc-monarch-primary-over: var(--clr-purple-300);
+  --fc-monarch-primary-down: var(--clr-purple-700);
+
+  /* calendar content */
+  --fc-monarch-highlight: var(--clr-lavender-100);
+  --fc-monarch-now: var(--clr-purple-500);
+
+  /* neutral backgrounds */
+  --fc-monarch-background: var(--clr-white);
+  --fc-monarch-faint: var(--clr-lavender-100);
+
+  /* neutral foregrounds */
+  --fc-monarch-foreground: var(--clr-gray-800);
+  --fc-monarch-faint-foreground: var(--clr-gray-400);
+  --fc-monarch-muted-foreground: var(--clr-gray-500);
+
+  /* neutral borders */
+  --fc-monarch-border: var(--clr-lavender-300);
+}
+
+.dayHeaderContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0;
+  transform: translateX(-28px);
+}
+
+.dayHeaderWeekday {
+  font-size: var(--fs-10);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--clr-gray-500);
+}
+
+.dayHeaderNumber {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 34px;
+  height: 34px;
+  background: var(--clr-lavender-300);
+  color: var(--clr-gray-700);
+  font-family: var(--ff-heading);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  border-radius: 50%;
+}
+
+.dayHeaderToday {
+  background: var(--clr-lavender-300);
+  color: var(--clr-purple-700);
+  font-weight: 700;
+}
+
+.slotLabel {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--clr-gray-500);
+}
+
+:global(.fc-Fd.fc-jN.fc-JG.fc-zo.fc-0u) {
+  padding-top: 8px !important;
+}
+
+:global([data-time="00:00:00"] .fc-monarch-pps) {
+  display: flex !important;
+  top: -16px !important;
+}

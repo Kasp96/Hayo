@@ -1,0 +1,19 @@
+.separator {
+  display: flex;
+  align-items: center;
+  color: var(--clr-gray-600);
+  font-family: var(--ff-ui-primary);
+}
+.separator::before,
+.separator::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid var(--clr-separator);
+}
+.separator::before {
+  margin-right: 15px;
+}
+.separator::after {
+  margin-left: 15px;
+}
+

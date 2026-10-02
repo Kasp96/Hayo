@@ -1,0 +1,15 @@
+.daysList {
+  display: flex;
+  flex-direction: column;
+}
+
+.daysListError {
+  outline: 1px solid var(--clr-red-500);
+  outline-offset: 8px;
+  border-radius: 4px;
+}
+
+.sectionErrorSpacing {
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.5rem;
+}

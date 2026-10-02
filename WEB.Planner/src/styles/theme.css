@@ -1,0 +1,103 @@
+:root {
+  --ff-heading: var(--ff-heading-7);
+
+  --ff-heading-1: "Playfair Display", serif; /* Elegancki, sofistykowany */
+  --ff-heading-2: "Fraunces", serif; /* Unikalne serifu */
+  --ff-heading-3: "Oswald", sans-serif; /* Bold, skondensowany */
+  --ff-heading-4: "Bebas Neue", sans-serif; /* Śmiały, geometryczny */
+  --ff-heading-5: "Russo One", sans-serif; /* Nowoczesny, mocny */
+  --ff-heading-6: "Orbitron", sans-serif; /* Futurystyczny, sci-fi */
+  --ff-heading-7: "Fredoka", sans-serif; /* Zaokrąglony, przyjazny */
+  --ff-heading-8: "Cabin Sketch", sans-serif; /* Szkicowy, kreatywny */
+  --ff-heading-9: "Righteous", sans-serif; /* Geometryczny, asymetryczny */
+  --ff-heading-10:
+    "Pathway Gothic One", sans-serif; /* Kondensowany, nowoczesny */
+
+  --ff-ui-primary: "Inter", sans-serif;
+  --ff-ui-secondary: "ABeeZee", sans-serif;
+
+  --clr-gradient-main: linear-gradient(90deg, #9a6ff5 20%, #ff74c8 100%);
+  --clr-gradient-main-50: linear-gradient(90deg, #9a85e5 20%, #d17eb0 100%);
+  /* --clr-gradient-main: linear-gradient(160deg, #ffb38a 0%, #c8b6ff 100%); */
+  --clr-gradient-shadow: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.45),
+    rgba(255, 255, 255, 0.45)
+  );
+  --clr-gradient-button: linear-gradient(
+    90deg,
+    #ff8a3d 0%,
+    #d85ac4 45%,
+    #6b42f1 100%
+  );
+
+  --clr-bg-main: #6b42f12d;
+  --clr-white: #ffffff;
+  --clr-black: #000000;
+  --clr-red-700: #ff0000;
+  --clr-red-600: #ff3737;
+  --clr-gray-900: #1e1e1e;
+  --clr-gray-800: #3c3b3b;
+  --clr-gray-700: #4a4a4a;
+  --clr-gray-600: #7b7b7b;
+  --clr-gray-500: #8a8a8a;
+  --clr-gray-400: #b5b8c2;
+  --clr-gray-300: #8f92a1;
+  --clr-gray-250: #d8dbe4;
+  --clr-gray-200: #e3e6ee;
+  --clr-gray-100: #eef0f3;
+  --clr-orange-300: #e17858;
+  --clr-orange-500: #ff5e2b;
+  --clr-purple-300: #a278ff;
+  --clr-purple-500: #7b3eff;
+  --clr-purple-700: #58389c;
+  --clr-blue-50: #eaf3fe;
+  --clr-blue-100: #dbeafe;
+  --clr-blue-200: #bfdbfe;
+  --clr-blue-300: #93c5fd;
+  --clr-blue-400: #60a5fa;
+  --clr-blue-500: #3b82f6;
+  --clr-blue-600: #2563eb;
+  --clr-blue-700: #1d4ed8;
+  --clr-blue-800: #1e40af;
+  --clr-blue-900: #1e3a8a;
+  --clr-lavender-100: #f8f1fc;
+  --clr-lavender-200: #f3e8ff;
+  --clr-lavender-300: #e9d6ff;
+  --clr-lavender-400: #e2cffa;
+  --clr-lavender-500: #b496d1;
+  --clr-lavender-600: #7a6f85;
+  --clr-plum-700: #3a1f66;
+  --clr-red-500: #ef5350;
+  --clr-amber-500: #ffca28;
+  --clr-green-500: #66bb6a;
+  --clr-separator: #a1a0a2;
+  --clr-transparent: transparent;
+  --clr-shadow: rgba(255, 255, 255, 0.2);
+
+  --fs-10: 10px;
+  --fs-11: 11px;
+  --fs-xs: 12px;
+  --fs-13: 13px;
+  --fs-sm: 14px;
+  --fs-15: 15px;
+  --fs-base: 16px;
+  --fs-17: 17px;
+  --fs-18: 18px;
+  --fs-19: 19px;
+  --fs-lg: 20px;
+  --fs-22: 22px;
+  --fs-xl: 24px;
+  --fs-26: 26px;
+  --fs-28: 28px;
+  --fs-30: 30px;
+  --fs-2xl: 32px;
+  --fs-36: 36px;
+  --fs-3xl: 40px;
+  --fs-4xl: 48px;
+  --fs-5xl: 64px;
+  --fs-6xl: 72px;
+  --fs-7xl: 80px;
+  --fs-8xl: 86px;
+  --fs-9xl: 92px;
+}

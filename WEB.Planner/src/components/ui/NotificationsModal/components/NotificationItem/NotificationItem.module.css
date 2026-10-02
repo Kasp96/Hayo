@@ -1,0 +1,71 @@
+.notification {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem;
+  width: 100%;
+  border-radius: 6px;
+}
+.unread {
+  background-color: var(--clr-blue-50);
+}
+
+.notification::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 1rem;
+  right: 1rem;
+  height: 1px;
+  background-color: var(--clr-gray-200);
+}
+
+.left {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.invitationBtn {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  background: none;
+}
+.invitationBtn:first-of-type {
+  color: var(--clr-blue-500);
+}
+.invitationBtn:last-of-type {
+  color: var(--clr-red-500);
+}
+
+.notification img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--clr-purple-500);
+}
+
+.notificationInfo {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+}
+
+.notificationTitle {
+  font-size: var(--fs-13);
+  color: var(--clr-gray-800);
+}
+
+.notificationDate {
+  font-size: var(--fs-xs);
+  color: var(--clr-gray-300);
+}
+
+.notificationUnread {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--clr-red-500);
+  flex-shrink: 0;
+}
+

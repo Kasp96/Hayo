@@ -1,0 +1,58 @@
+.mainHeader {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  background-color: var(--clr-white);
+  border-bottom: 1px solid var(--clr-gray-200);
+  z-index: 1;
+}
+.mainHeader h2 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-lg);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+  margin-right: 0.5rem;
+}
+
+.mainHeader img {
+  width: 3rem;
+  margin-right: -0.25rem;
+}
+
+.mainHeader .icons svg {
+  padding: 0.25rem;
+  font-size: var(--fs-xl);
+  color: var(--clr-gray-700);
+  cursor: pointer;
+}
+.mainHeader .icons .filters {
+  color: var(--clr-purple-300);
+  filter: drop-shadow(0px 0px 12px #7b3eff);
+}
+.isHidden {
+  display: none;
+}
+.returnIcon {
+  margin-block: auto;
+  padding-block: 0.5rem !important;
+  margin-left: 1rem;
+  width: 2rem;
+  height: 2rem;
+  color: var(--clr-lavender-400);
+}
+
+.userFiltersWrapper,
+.bellIconWrapper {
+  position: relative;
+}

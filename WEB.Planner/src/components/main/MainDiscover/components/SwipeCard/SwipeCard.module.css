@@ -1,0 +1,177 @@
+.profile {
+  width: calc(100% - 2rem);
+  max-width: 380px;
+  height: clamp(290px, 42vh, 390px);
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+  background: var(--clr-gray-900);
+  grid-row: 1;
+  grid-column: 1;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+
+.profile:active {
+  cursor: grabbing;
+}
+
+.cardBg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+}
+
+.cardOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.06) 0%,
+    rgba(0, 0, 0, 0) 35%,
+    rgba(0, 0, 0, 0.55) 65%,
+    rgba(0, 0, 0, 0.9) 100%
+  );
+}
+
+.tintLike {
+  position: absolute;
+  inset: 0;
+  background: rgba(72, 199, 116, 0.45);
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.tintPass {
+  position: absolute;
+  inset: 0;
+  background: rgba(239, 83, 80, 0.45);
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.cardTop {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 3;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.distanceBadge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(0, 0, 0, 0.48);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  padding: 5px 12px;
+  border-radius: 100px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.cardInfo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.1rem 1.25rem 1.35rem;
+  z-index: 3;
+}
+
+.cardTags {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.6rem;
+}
+
+.cardTagPrimary {
+  background: rgba(225, 120, 88, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 160, 120, 0.55);
+  color: white;
+  padding: 3px 11px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.cardTag {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: rgba(255, 255, 255, 0.9);
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.cardName {
+  font-size: clamp(1.45rem, 7vw, 2rem);
+  color: white;
+  font-weight: 500;
+  line-height: 1.2;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.25);
+  font-family: var(--ff-ui-primary);
+  letter-spacing: -0.01em;
+}
+
+.cardAge {
+  font-weight: 400;
+  font-size: 0.7em;
+  opacity: 0.85;
+}
+
+.swipeTriggerLeft,
+.swipeTriggerRight {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.5rem;
+  height: 2.5rem;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  z-index: 4;
+  font-size: 0.9rem;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.swipeTriggerLeft {
+  left: 0.85rem;
+}
+
+.swipeTriggerRight {
+  right: 0.85rem;
+}
+
+.swipeTriggerLeft:hover,
+.swipeTriggerRight:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-50%) scale(1.1);
+}

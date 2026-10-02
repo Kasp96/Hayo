@@ -1,0 +1,38 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--clr-lavender-200);
+}
+
+.title {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--clr-purple-700);
+  letter-spacing: 0.15px;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.closeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--clr-lavender-300);
+  background: var(--clr-lavender-100);
+  color: var(--clr-purple-700);
+  font-size: 11px;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+
+.closeBtn:hover {
+  background: var(--clr-lavender-300);
+}
+

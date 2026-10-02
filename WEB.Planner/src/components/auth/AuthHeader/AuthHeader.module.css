@@ -1,0 +1,80 @@
+.header {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.header img {
+  width: 160px;
+  height: 160px;
+}
+.header h1 {
+  font-family: var(--ff-heading);
+  font-weight: 500;
+  font-size: var(--fs-5xl);
+  color: var(--clr-gray-900);
+  margin-top: -1.5rem;
+}
+.hidden {
+  display: none;
+}
+.marginTop {
+  margin-top: 0.5rem !important;
+}
+.marginBottom {
+  margin-bottom: 2rem;
+}
+
+.header h1.size18 {
+  font-size: var(--fs-18);
+}
+.header h1.size19 {
+  font-size: var(--fs-19);
+}
+.header h1.sizeLg {
+  font-size: var(--fs-lg);
+}
+.header h1.sizeLg {
+  font-size: var(--fs-lg);
+}
+
+.header h1.size22 {
+  font-size: var(--fs-22);
+}
+
+.header h1.sizeXl {
+  font-size: var(--fs-xl);
+}
+
+.header h1.size26 {
+  font-size: var(--fs-26);
+}
+
+.header h1.size2xl {
+  font-size: var(--fs-2xl);
+}
+.header h1.size36 {
+  font-size: var(--fs-36);
+}
+
+.header h1.size3xl {
+  font-size: var(--fs-3xl);
+}
+
+.header h1.size4xl {
+  font-size: var(--fs-4xl);
+}
+
+.header h1.size5xl {
+  font-size: var(--fs-5xl);
+  font-weight: 700;
+}
+
+.header h1.size6xl {
+  font-size: var(--fs-6xl);
+}
+
+.header h1.size7xl {
+  font-size: var(--fs-7xl);
+}
+

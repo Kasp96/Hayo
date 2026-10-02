@@ -1,0 +1,221 @@
+.profileSection {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--ff-ui-primary);
+  padding-inline: 24px;
+}
+
+.settings svg {
+  width: 20px;
+  height: 20px;
+}
+
+.imgBox {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+}
+
+.imgBox img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.imgBox::before {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background: var(--clr-gradient-main);
+  border-radius: 16px;
+  transform: scale(1.06);
+}
+
+.userVerified {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 28px;
+  height: 28px;
+  color: var(--clr-white);
+  border: 2px solid var(--clr-white);
+  border-radius: 50%;
+  background-color: var(--clr-purple-500);
+}
+
+.userVerified svg {
+  width: 13px;
+  height: 13px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding-block: 2rem 0.75rem;
+}
+
+.userName {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  color: var(--clr-gray-800);
+}
+
+.age {
+  color: var(--clr-gray-500);
+  font-weight: 400;
+}
+
+.user {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.editProfileButton {
+  padding: 7px 28px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--clr-purple-700);
+  background: var(--clr-lavender-200);
+  border: 1px solid var(--clr-lavender-300);
+  border-radius: 20px;
+  transition: background 0.15s;
+}
+
+.editProfileButton:hover {
+  background: var(--clr-lavender-300);
+}
+
+.body {
+  margin-block: 0.5rem 0.75rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.manageTagsBtn {
+  flex: 1;
+  padding: 14px 10px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-15);
+  font-weight: 600;
+  color: var(--clr-white);
+  background: linear-gradient(135deg, #f5a623 0%, #e17858 100%);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 12px rgba(225, 120, 88, 0.35);
+  transition: opacity 0.15s;
+}
+
+.manageTagsBtn:hover {
+  opacity: 0.88;
+}
+
+.editProfileBtn {
+  flex: 1;
+  padding: 14px 10px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-15);
+  font-weight: 600;
+  color: var(--clr-purple-700);
+  background: var(--clr-lavender-200);
+  border: 1px solid var(--clr-lavender-300);
+  border-radius: 14px;
+  transition: background 0.15s;
+}
+
+.editProfileBtn:hover {
+  background: var(--clr-lavender-300);
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0.75rem;
+  background: var(--clr-gradient-main);
+  border-radius: 16px;
+}
+.option h3 {
+  font-family: var(--ff-heading);
+  font-weight: 500;
+  font-size: var(--fs-22);
+  color: var(--clr-white);
+}
+.optionFeatures {
+  margin-block: 0.75rem;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background: var(--clr-shadow);
+  border-radius: 14px;
+}
+
+.comparisonGrid {
+  display: grid;
+  grid-template-columns: 1fr 44px 64px;
+  row-gap: 0.75rem;
+  align-items: center;
+}
+
+.columnTitle {
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--clr-white);
+  opacity: 0.85;
+}
+
+.feature {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--clr-white);
+  text-align: left;
+}
+
+.comparisonGrid svg {
+  justify-self: center;
+  font-size: 14px;
+  color: var(--clr-white);
+}
+
+.option p {
+  margin-block: 1rem;
+  font-size: var(--fs-17);
+  color: var(--clr-white);
+}
+.option button {
+  padding: 10px 20px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-base);
+  font-weight: 500;
+  background: var(--clr-white);
+  border-radius: 36px;
+}
+.dots {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--clr-gray-200);
+  opacity: 0.7;
+}
+.dot.active {
+  background: var(--clr-purple-500);
+}

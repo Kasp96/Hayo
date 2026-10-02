@@ -1,0 +1,18 @@
+.viewButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--clr-lavender-100);
+  color: var(--clr-purple-700);
+  font-family: var(--ff-ui-primary);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: background-color 0.15s ease;
+}
+
+.viewButton:active {
+  background: var(--clr-lavender-200);
+}

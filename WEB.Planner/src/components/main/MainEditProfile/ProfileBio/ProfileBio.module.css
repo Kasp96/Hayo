@@ -1,0 +1,43 @@
+.bioSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.bioSection h3 {
+  font-size: var(--fs-19);
+  color: var(--clr-gray-900);
+  line-height: 0;
+}
+
+.bioSection p {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+  font-weight: 500;
+}
+
+.bioSection .textAreaBox {
+  position: relative;
+}
+
+.bioSection textarea {
+  padding: 12px 14px;
+  width: 100%;
+  resize: none;
+  height: 160px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-15);
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 16px;
+}
+.bioSection textarea:focus {
+  outline: none;
+}
+.bioSection .maxLength {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  font-size: var(--fs-11);
+  color: var(--clr-gray-700);
+}
+

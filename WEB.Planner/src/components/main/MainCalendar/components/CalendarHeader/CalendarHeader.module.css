@@ -1,0 +1,80 @@
+.calendarHeader {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.35rem;
+  padding: 0.65rem 1rem 0.9rem;
+  background: linear-gradient(
+    180deg,
+    var(--clr-lavender-100) 0%,
+    var(--clr-white) 92%
+  );
+  border-radius: 0;
+}
+
+/* .calendarHeader::after {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 0.25rem;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--clr-gradient-main);
+  opacity: 0.22;
+} */
+
+.dayColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  flex: 1;
+}
+
+.dayLabel {
+  font-size: var(--fs-10);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--clr-gray-500);
+  transition: color 0.15s ease;
+}
+
+.dayNumber {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 34px;
+  height: 34px;
+  background: transparent;
+  color: var(--clr-gray-700);
+  font-family: var(--ff-heading);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  border-radius: 50%;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.dayNumber:active {
+  transform: scale(0.93);
+}
+
+.dayColumn:nth-child(6) .dayLabel,
+.dayColumn:nth-child(7) .dayLabel {
+  color: var(--clr-lavender-500);
+}
+
+.currentDay {
+  background: transparent;
+  border: 1.5px solid var(--clr-lavender-500);
+  color: var(--clr-gray-800);
+  font-weight: 700;
+}
+
+.selectedDay {
+  background: var(--clr-purple-300);
+}

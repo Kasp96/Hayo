@@ -1,0 +1,12 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow-y: auto;
+  padding: 8px;
+  gap: 0.5rem;
+  max-height: 375px;
+  overflow-y: scroll;
+}
+
+

@@ -1,0 +1,61 @@
+.menuWrapper {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  right: 0;
+  z-index: 10;
+}
+
+.menu {
+  position: relative;
+  background-color: var(--clr-white);
+  border: 1px solid var(--clr-lavender-500);
+  border-radius: 8px;
+  padding: 6px;
+  min-width: 140px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-800);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.menu li input {
+  border: 1px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+.menu li:hover {
+  background-color: var(--clr-lavender-100);
+}
+
+.menu::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  right: 14px;
+  width: 12px;
+  height: 12px;
+  background-color: var(--clr-white);
+  border-right: 1px solid var(--clr-lavender-500);
+  border-bottom: 1px solid var(--clr-lavender-500);
+  transform: rotate(45deg);
+}
+

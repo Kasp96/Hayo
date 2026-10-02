@@ -1,0 +1,94 @@
+.tabs {
+  position: relative;
+  display: flex;
+  align-self: center;
+  gap: 0.25rem;
+  margin-bottom: 1.75rem;
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+}
+
+.tabs button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  background-color: transparent;
+  font-size: var(--fs-xs);
+  font-family: var(--ff-ui-primary);
+  color: var(--clr-gray-300);
+  font-weight: 500;
+  padding: 0.5rem 2rem 0.6rem;
+  border-radius: 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+  z-index: 1;
+}
+
+.tabName {
+  font-family: var(--ff-heading);
+  font-weight: 500;
+}
+
+.tabIcon {
+  font-size: 1.2rem;
+  transition: color 0.2s;
+}
+
+.tabDot {
+  display: block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(224, 92, 48, 0.6);
+  opacity: 0;
+  transform: scale(0.4);
+  transition:
+    opacity 0.25s,
+    transform 0.25s;
+}
+
+.tabs button:hover {
+  color: var(--clr-gray-600);
+}
+
+.tabs.isActive button:first-child,
+.tabs:not(.isActive) button:last-child {
+  color: var(--clr-gray-800);
+  font-weight: 650;
+  background: transparent;
+  box-shadow: none;
+}
+
+.tabs.isActive button:first-child {
+  color: var(--clr-orange-500);
+}
+
+.tabs.isActive button:first-child .tabIcon {
+  color: var(--clr-orange-500);
+}
+
+.tabs:not(.isActive) button:last-child {
+  color: var(--clr-purple-500);
+}
+
+.tabs:not(.isActive) button:last-child .tabIcon {
+  color: var(--clr-purple-500);
+}
+
+.tabs.isActive button:first-child .tabDot,
+.tabs:not(.isActive) button:last-child .tabDot {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.tabs.isActive button:first-child .tabDot {
+  background-color: var(--clr-orange-500);
+}
+
+.tabs:not(.isActive) button:last-child .tabDot {
+  background-color: var(--clr-purple-500);
+}

@@ -1,0 +1,39 @@
+.languagesSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.languagesSection h3 {
+  font-size: var(--fs-19);
+  color: var(--clr-gray-900);
+  line-height: 0;
+}
+
+.languagesSection p {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+  font-weight: 500;
+}
+.languagesBox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 16px;
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 12px;
+  font-family: var(--ff-ui-primary);
+}
+
+.languagesBox button {
+  padding: 5px;
+  border-radius: 6px;
+  background-color: var(--clr-lavender-100);
+}
+.editIcon {
+  margin-left: auto;
+  color: var(--clr-gray-700);
+  font-size: var(--fs-26);
+}
+

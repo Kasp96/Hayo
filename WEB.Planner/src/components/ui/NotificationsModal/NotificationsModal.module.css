@@ -1,0 +1,45 @@
+.modal {
+  position: fixed;
+  top: 3.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(250px, 90vw, 290px);
+  min-height: 450px;
+  border-radius: 8px;
+  background: var(--clr-white);
+  box-shadow: 0px 2px 12px 2px rgb(117, 117, 117);
+  font-family: var(--ff-ui-primary);
+  z-index: 10;
+  overflow: hidden;
+  animation: slideDown 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: var(--clr-gray-400);
+  font-size: 0.95rem;
+}
+
+.viewAllBtn {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  width: 100%;
+  background: none;
+  font-family: var(--ff-ui-primary);
+  color: var(--clr-lavender-500);
+  font-weight: 500;
+}

@@ -1,0 +1,30 @@
+.flex {
+  display: flex;
+  width: 100%;
+  padding: 4px;
+  gap: 4px;
+  background: var(--clr-lavender-100);
+  border-radius: 14px;
+}
+
+.tabButton {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  font-family: var(--ff-ui-primary);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  color: var(--clr-lavender-600);
+  border: none;
+  border-radius: 10px;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.tabButton.isActive {
+  background: var(--clr-white);
+  color: var(--clr-purple-700);
+  box-shadow: 0 1px 4px rgba(30, 30, 30, 0.08);
+}

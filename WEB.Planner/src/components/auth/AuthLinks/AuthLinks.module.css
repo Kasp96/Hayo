@@ -1,0 +1,22 @@
+.links {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-15);
+  margin-top: 1.5rem;
+  font-weight: 500;
+}
+.links a:first-child {
+  color: var(--clr-purple-500);
+}
+.links a:last-child {
+  color: var(--clr-orange-500);
+}
+.hidden {
+  display: none;
+}
+
+.links.centered {
+  justify-content: center;
+}
+

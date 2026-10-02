@@ -1,0 +1,111 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 10, 40, 0.35);
+  z-index: 300;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 1.25rem;
+  background: var(--clr-white);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(30, 30, 30, 0.18);
+  font-family: var(--ff-ui-primary);
+  padding: 1.5rem;
+  animation: popIn 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--clr-gray-800);
+  margin: 0 0 0.5rem;
+}
+
+.description {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-500);
+  line-height: 1.5;
+  margin: 0 0 1.5rem;
+}
+
+.warning {
+  font-size: var(--fs-11);
+  font-weight: 600;
+  color: var(--clr-red-500);
+  background: rgba(239, 83, 80, 0.1);
+  border-radius: 10px;
+  padding: 0.55rem 0.75rem;
+  margin: -0.9rem 0 1.5rem;
+}
+
+.eventLabel {
+  color: var(--clr-purple-700);
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.cancelButton {
+  flex: 1;
+  padding: 0.75rem;
+  background: var(--clr-gray-100);
+  color: var(--clr-gray-700);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  border-radius: 12px;
+  transition: background-color 0.15s ease;
+}
+
+.cancelButton:active {
+  background: var(--clr-gray-200);
+}
+
+.deleteButton {
+  flex: 1;
+  padding: 0.75rem;
+  background: var(--clr-red-500);
+  color: var(--clr-white);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  border-radius: 12px;
+  transition: transform 0.1s ease;
+}
+
+.deleteButton:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,98 @@
+.photosSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  z-index: 0;
+}
+
+.photosSection h3 {
+  font-size: var(--fs-19);
+  color: var(--clr-gray-900);
+  line-height: 0;
+}
+
+.photosSection p {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+  font-weight: 500;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  gap: 0.5rem;
+}
+
+.photo {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  border: 1px solid var(--clr-gray-300);
+  border-radius: 16px;
+  z-index: 1;
+}
+.photo input[type="file"] {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.photos .hasPhoto {
+  border: none;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.mainBadge {
+  position: absolute;
+  bottom: 0.4rem;
+  left: 0.4rem;
+  background: rgba(0, 0, 0, 0.65);
+  color: var(--clr-white);
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.2rem 0.4rem;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.photo .addIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1.25rem;
+  height: 1.25rem;
+  transform: translate(-50%, -50%);
+  color: var(--clr-gray-700);
+  z-index: 2;
+  pointer-events: none;
+}
+.photos button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: -0.35rem;
+  right: -0.35rem;
+  background: none;
+  border: 1px solid var(--clr-gray-300);
+  border-radius: 50%;
+}
+.photos button svg {
+  background: var(--clr-gray-900);
+  padding: 8px;
+  color: var(--clr-white);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  pointer-events: none;
+}
+

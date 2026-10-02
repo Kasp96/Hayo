@@ -1,0 +1,76 @@
+.sportsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.sportItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--clr-gray-200);
+}
+
+.sportItem:first-child {
+  padding-top: 0;
+}
+.sportItem:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.sportName {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--clr-gray-800);
+}
+
+.sportBar {
+  display: flex;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.sportSeg {
+  width: 20px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--clr-gray-200);
+}
+
+.lvl1 .sportSegOn {
+  background: var(--clr-green-500);
+}
+.lvl2 .sportSegOn {
+  background: var(--clr-blue-400);
+}
+.lvl3 .sportSegOn {
+  background: var(--clr-purple-300);
+}
+
+.sportLevelText {
+  font-family: var(--ff-ui-primary);
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 72px;
+  text-align: right;
+}
+
+.lvl1 .sportLevelText {
+  color: var(--clr-gray-400);
+}
+.lvl2 .sportLevelText {
+  color: var(--clr-blue-500);
+}
+.lvl3 .sportLevelText {
+  color: var(--clr-purple-500);
+}

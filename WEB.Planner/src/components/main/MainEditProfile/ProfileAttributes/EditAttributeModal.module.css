@@ -1,0 +1,90 @@
+.modal {
+  padding-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--clr-white);
+  border: 1px solid var(--clr-gray-700);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  z-index: 10;
+  max-width: 430px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 40px 10px 12px;
+}
+
+.dragBar {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 5px;
+  background-color: var(--clr-gray-300);
+  border-radius: 20px;
+  touch-action: none;
+}
+
+.dragBar::before {
+  content: "";
+  position: absolute;
+  top: -1.5rem;
+  bottom: -1.5rem;
+  left: -2.5rem;
+  right: -2.5rem;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 2.5rem;
+  right: 1rem;
+  padding: 5px 10px;
+  background-color: var(--clr-lavender-400);
+  border-radius: 6px;
+}
+
+.modal h2 {
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.modal .description {
+  font-size: var(--fs-13);
+  color: var(--clr-gray-700);
+}
+
+.modal label {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 10px;
+}
+
+.editAttributeInput {
+  width: 100%;
+  padding: 4px 7px;
+  border: 1px solid var(--clr-gray-300);
+  border-radius: 2px;
+  font-family: var(--ff-ui-primary);
+  outline: none;
+}
+
+.clearBtn {
+  display: block;
+  margin: 1rem auto 0;
+  padding: 6px;
+  width: 50%;
+  font-family: var(--ff-ui-primary);
+  font-weight: 500;
+  background-color: transparent;
+  border: 1px solid var(--clr-gray-400);
+  border-radius: 6px;
+}

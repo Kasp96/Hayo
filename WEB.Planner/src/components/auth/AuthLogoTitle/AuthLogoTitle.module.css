@@ -1,0 +1,6 @@
+.title {
+    color: var(--clr-white);
+    font-size: var(--fs-15);
+    font-family: var(--ff-heading);
+    font-weight: 400;
+}

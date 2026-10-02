@@ -1,0 +1,26 @@
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.detailIcon {
+  font-size: 13px;
+  color: var(--clr-purple-300);
+  flex-shrink: 0;
+  width: 14px;
+  text-align: center;
+}
+
+.detailVal {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--clr-gray-700);
+}

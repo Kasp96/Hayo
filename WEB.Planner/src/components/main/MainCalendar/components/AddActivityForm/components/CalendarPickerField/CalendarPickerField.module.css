@@ -1,0 +1,44 @@
+.field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 0.9rem;
+  background: var(--clr-gray-100);
+  border: 1.5px solid transparent;
+  border-radius: 12px;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.field:active {
+  background: var(--clr-lavender-100);
+}
+
+.fieldFilled {
+  background: var(--clr-lavender-100);
+  border-color: var(--clr-lavender-300);
+}
+
+.fieldFilled:active {
+  background: var(--clr-lavender-200);
+}
+
+.fieldValue {
+  color: var(--clr-purple-700);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.fieldPlaceholder {
+  color: var(--clr-gray-400);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.editIcon {
+  color: var(--clr-purple-500);
+  font-size: var(--fs-13);
+}

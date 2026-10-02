@@ -1,0 +1,56 @@
+.field {
+  position: relative;
+}
+
+.category {
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--clr-gray-500);
+  border-radius: 12px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-base);
+  outline: none;
+}
+
+.categoryWrapper {
+  position: relative;
+}
+.deleteCategoryBtn {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  top: -0.5rem;
+  right: -0.5rem;
+  font-size: var(--fs-base);
+  border: 1px solid var(--clr-gray-900);
+  background-color: var(--clr-white);
+  border-radius: 50%;
+}
+
+.categoryBtn {
+  padding: 7px 12px;
+  font-size: var(--fs-base);
+  background: var(--clr-lavender-500);
+  border-radius: 16px;
+}
+
+.category svg {
+  padding: 8px;
+  font-size: var(--fs-sm);
+  background-color: var(--clr-lavender-200);
+  border-radius: 50%;
+}
+.errorText {
+  position: absolute;
+  bottom: -1rem;
+  color: var(--clr-red-500);
+  font-size: var(--fs-11);
+  margin-top: 4px;
+}
+
+.inputError {
+  border-color: var(--clr-red-500) !important;
+}
+

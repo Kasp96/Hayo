@@ -1,0 +1,19 @@
+.badge {
+  position: absolute;
+  top: -6px;
+  left: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 18px;
+  min-height: 18px;
+  border-radius: 50%;
+  background-color: var(--clr-red-600);
+  padding: 2px 4px;
+  pointer-events: none;
+}
+.badge span {
+  font-size: var(--fs-xs);
+  color: var(--clr-gray-200);
+}
+

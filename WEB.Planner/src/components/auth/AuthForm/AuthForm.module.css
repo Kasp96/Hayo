@@ -1,0 +1,61 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-block: 1.5rem 1rem;
+  padding-inline: 24px;
+  text-align: center;
+}
+
+.errorText {
+  position: absolute;
+  bottom: -0.8rem;
+  left: 0;
+  font-size: 11px;
+  font-family: var(--ff-ui-secondary);
+  color: var(--clr-red-500);
+}
+.errorTextLong {
+  bottom: -1.75rem;
+}
+
+.form div:nth-child(1),
+.form div:nth-child(2),
+.form div:nth-child(3) {
+  position: relative;
+}
+
+.form div input {
+  padding: 14px 16px;
+  width: 100%;
+  font-size: var(--fs-18);
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 12px;
+}
+
+.form div input::placeholder {
+  font-size: var(--fs-18);
+  color: var(--clr-gray-300);
+}
+
+.form div input:focus {
+  outline: none;
+}
+
+.form div input.error {
+  border: 1px solid var(--clr-red-500);
+}
+
+.form a {
+  margin: 0 auto;
+  width: fit-content;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-15);
+  font-weight: 600;
+  color: var(--clr-gray-900);
+}
+
+.isHidden {
+  display: none;
+}
+

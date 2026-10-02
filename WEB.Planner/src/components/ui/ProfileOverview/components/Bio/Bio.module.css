@@ -1,0 +1,6 @@
+.bio {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.65;
+  color: var(--clr-gray-700);
+}

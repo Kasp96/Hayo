@@ -1,0 +1,9 @@
+.layout {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  height: calc(100% - 7rem);
+  overflow: hidden;
+}

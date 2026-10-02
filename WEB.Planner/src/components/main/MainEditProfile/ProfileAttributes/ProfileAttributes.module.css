@@ -1,0 +1,41 @@
+.attributesSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.attributesSection h3 {
+  font-size: var(--fs-19);
+  color: var(--clr-gray-900);
+  line-height: 0;
+}
+
+.attributesSection p {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+  font-weight: 500;
+}
+
+.attributesBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.profileRow.profileRow {
+  border-radius: 16px;
+  border: 1px solid var(--clr-gray-400);
+}
+
+.profileRow.profileRow div p {
+  color: var(--clr-gray-900);
+}
+
+.profileRow.profileRow svg {
+  color: var(--clr-purple-500);
+}
+
+.profileRow.profileRow .arrowIcon {
+  margin-left: 0.5rem;
+  color: var(--clr-gray-300);
+}

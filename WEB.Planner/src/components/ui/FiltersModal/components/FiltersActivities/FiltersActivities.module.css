@@ -1,0 +1,59 @@
+.tagsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px 4px 11px;
+  background: var(--clr-lavender-200);
+  border: 1px solid var(--clr-lavender-300);
+  color: var(--clr-purple-700);
+  border-radius: 99px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.tagRemove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  background: var(--clr-lavender-400);
+  border: none;
+  border-radius: 50%;
+  color: var(--clr-white);
+  font-size: 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+  line-height: 1;
+}
+
+.tagRemove:hover {
+  background: var(--clr-purple-500);
+}
+
+.addTagBtn {
+  padding: 4px 11px;
+  background: none;
+  border: 1.5px dashed var(--clr-lavender-400);
+  border-radius: 99px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--clr-lavender-500);
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    color 0.15s;
+}
+
+.addTagBtn:hover {
+  border-color: var(--clr-purple-500);
+  color: var(--clr-purple-500);
+}
+

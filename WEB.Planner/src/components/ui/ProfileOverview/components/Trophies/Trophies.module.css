@@ -1,0 +1,137 @@
+.cardNoPad {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: var(--clr-white);
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.sectionLabelPadded {
+  font-family: var(--ff-ui-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--clr-lavender-500);
+  padding: 14px 16px 0;
+}
+.trophyList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 12px 12px;
+}
+
+.trophyCard {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--clr-gray-200);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  background: var(--clr-white);
+}
+
+.trophyBanner {
+  position: relative;
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+}
+
+.trophyPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.trophyOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.08) 0%,
+    rgba(0, 0, 0, 0.62) 100%
+  );
+}
+
+.trophySportTag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-family: var(--ff-ui-primary);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--clr-white);
+  letter-spacing: 0.03em;
+}
+
+.trophyPhotoFooter {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trophyEmojiFloat {
+  font-size: 24px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.trophyPhotoTitle {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-17);
+  font-weight: 600;
+  color: var(--clr-white);
+  line-height: 1.2;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.trophyBody {
+  padding: 10px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trophyTitle {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-17);
+  font-weight: 600;
+  color: var(--clr-gray-900);
+  line-height: 1.2;
+}
+
+.trophyMeta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-xs);
+  color: var(--clr-gray-500);
+}
+
+.trophyMetaIcon {
+  font-size: 11px;
+  color: var(--clr-purple-300);
+}
+
+.trophyDesc {
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+  line-height: 1.55;
+  margin-top: 2px;
+}

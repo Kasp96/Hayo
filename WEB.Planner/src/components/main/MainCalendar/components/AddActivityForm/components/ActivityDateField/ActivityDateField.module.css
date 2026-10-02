@@ -1,0 +1,16 @@
+.dateInput {
+  padding: 0.6rem 0.75rem;
+  background: var(--clr-gray-100);
+  color: var(--clr-gray-800);
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 10px;
+}
+
+.dateInput:focus {
+  background: var(--clr-white);
+  outline: 2px solid var(--clr-purple-300);
+  outline-offset: -1px;
+}

@@ -1,0 +1,40 @@
+.field {
+  position: relative;
+}
+
+.textAreaBox {
+  position: relative;
+}
+
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  resize: none;
+  height: 120px;
+  font-family: var(--ff-ui-primary);
+  font-size: var(--fs-base);
+  background: transparent;
+  outline: none;
+  border-radius: 16px;
+}
+
+ .maxLength {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  font-size: var(--fs-11);
+  color: var(--clr-gray-700);
+}
+
+.errorText {
+  position: absolute;
+  bottom: -1rem;
+  left: 0;
+  color: var(--clr-red-500);
+  font-size: var(--fs-11);
+  margin-top: 4px;
+}
+
+.inputError {
+  border-color: var(--clr-red-500) !important;
+}

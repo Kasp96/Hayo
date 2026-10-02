@@ -1,0 +1,16 @@
+.inputError {
+  border-color: var(--clr-red-500) !important;
+}
+
+.inputError:focus {
+  outline-color: var(--clr-red-500) !important;
+}
+
+.errorText {
+  position: absolute;
+  bottom: -1rem;
+  left: 0;
+  color: var(--clr-red-500);
+  font-size: var(--fs-11);
+  margin-top: 4px;
+}

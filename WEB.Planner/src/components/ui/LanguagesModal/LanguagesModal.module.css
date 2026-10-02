@@ -1,0 +1,95 @@
+.languagesBox {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 0.5rem 1rem;
+  padding: 12px;
+  padding-right: 10%;
+  border: 1px solid var(--clr-gray-200);
+  border-radius: 12px;
+  font-family: var(--ff-ui-primary);
+}
+
+.languagesBox button {
+  padding: 5px;
+  border-radius: 6px;
+  background-color: var(--clr-lavender-100);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+  font-family: var(--ff-heading);
+  background: var(--clr-white);
+  color: var(--clr-gray-900);
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.15s ease;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: var(--ff-ui-priamry);
+  margin-bottom: 0.75rem;
+}
+.searchInput:focus {
+  outline: none;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 1fr 20px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.item:hover {
+  background-color: #f5f5f5;
+}
+
+.item.checked {
+  background-color: #f0f0f0;
+  font-weight: 500;
+}
+
+.name {
+  font-size: var(--fs-18);
+  color: var(--clr-gray-300);
+  font-family: var(--ff-ui-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: var(--clr-primary, #3b82f6);
+  justify-self: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.noResults {
+    text-align: center;
+}

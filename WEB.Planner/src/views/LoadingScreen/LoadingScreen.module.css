@@ -1,0 +1,18 @@
+.section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: var(--ff-ui-primary);
+}
+.section img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: -2rem;
+}
+.section h2 {
+    font-size: var(--fs-2xl);
+    font-weight: 500;
+}
